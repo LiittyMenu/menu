@@ -58,6 +58,8 @@ main{padding:28px 0 60px}
 .type-head h3{margin:0;font-size:1.15rem;font-weight:600}
 .type-head .puffs{color:var(--muted);font-weight:500;margin-left:8px;font-size:.95rem}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+.tile{min-width:0}
+.tile .fl{overflow-wrap:anywhere}
 .tile{font:inherit;color:var(--ink);text-align:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 8px 10px;display:grid;gap:6px;align-content:start;cursor:pointer}
 .tile:hover{border-color:var(--accent)}
 .tile .ph{aspect-ratio:1;display:grid;place-items:center;border-radius:8px;overflow:hidden}
@@ -131,7 +133,7 @@ body.has-timer main{padding-bottom:90px}
   .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:2px 20px}
   .chip{flex:0 0 auto}
   .grid{grid-template-columns:1fr;gap:10px}
-  .tiles{grid-template-columns:repeat(3,1fr);gap:8px}
+  .tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
   .type{padding:12px}
   .card{grid-template-rows:none;grid-template-columns:88px 1fr}
   .card .thumb{aspect-ratio:auto;min-height:100%;place-items:start center;background:#fff!important}
@@ -219,23 +221,23 @@ const SECRET = "shop-7Rk2"; // change this to cancel today's code immediately
 const ITEMS = [
   /* ---- Vapes ---- */
   { name:"Geek Bar Pulse", brand:"Geek Bar", category:"Vapes", price:25, desc:"15K puffs", status:"in", color:"#cfd8f2",
-    flavors:["Blue Razz Ice", "Strawberry Savers", "B-Burst", "OMG B-Burst", "Sour Apple B-Burst", "Pink Lemonade", "Peach Lemonade", "Punch", "Sour Blue Dust", "Banana Ice", "Juicy Peach Ice", "Drop Sour Savers", "Mexico Mango", "Blueberry Watermelon", "Fcuking Fab", "Sour Apple Ice", "White Gummy Ice", "Sour Watermelon Drop"], soldOut:[],
-    photos:{ "Blue Razz Ice":"images/gbp-blue-razz-ice.jpg", "Strawberry Savers":"images/gbp-strawberry-savers.jpg", "B-Burst":"images/gbp-b-burst.jpg", "OMG B-Burst":"images/gbp-omg-b-burst.jpg", "Sour Apple B-Burst":"images/gbp-sour-apple-b-burst.jpg", "Pink Lemonade":"images/gbp-pink-lemonade.jpg", "Peach Lemonade":"images/gbp-peach-lemonade.jpg", "Punch":"images/gbp-punch.jpg", "Sour Blue Dust":"images/gbp-sour-blue-dust.jpg", "Banana Ice":"images/gbp-banana-ice.jpg", "Juicy Peach Ice":"images/gbp-juicy-peach-ice.jpg", "Drop Sour Savers":"images/gbp-drop-sour-savers.jpg", "Mexico Mango":"images/gbp-mexico-mango.jpg", "Blueberry Watermelon":"images/gbp-blueberry-watermelon.jpg", "Fcuking Fab":"images/gbp-fcuking-fab.jpg", "Sour Apple Ice":"images/gbp-sour-apple-ice.jpg", "White Gummy Ice":"images/gbp-white-gummy-ice.jpg", "Sour Watermelon Drop":"images/gbp-sour-watermelon-drop.jpg" } },
+    flavors:["OMG B-Burst", "Sour Apple Ice", "Drop Sour Savers", "Pink Lemonade", "Blue Razz Ice", "Sour Blue Dust", "Sour Apple B-Burst", "Banana Ice", "Fcuking Fab", "Juicy Peach Ice", "Blueberry Watermelon", "White Gummy Ice", "B-Burst", "Peach Lemonade", "Mexico Mango", "Sour Watermelon Drop"], soldOut:[],
+    photos:{"OMG B-Burst": "images/gbp-omg-b-burst.jpg", "Sour Apple Ice": "images/gbp-sour-apple-ice.jpg", "Drop Sour Savers": "images/gbp-drop-sour-savers.jpg", "Pink Lemonade": "images/gbp-pink-lemonade.jpg", "Blue Razz Ice": "images/gbp-blue-razz-ice.jpg", "Sour Blue Dust": "images/gbp-sour-blue-dust.jpg", "Sour Apple B-Burst": "images/gbp-sour-apple-b-burst.jpg", "Banana Ice": "images/gbp-banana-ice.jpg", "Fcuking Fab": "images/gbp-fcuking-fab.jpg", "Juicy Peach Ice": "images/gbp-juicy-peach-ice.jpg", "Blueberry Watermelon": "images/gbp-blueberry-watermelon.jpg", "White Gummy Ice": "images/gbp-white-gummy-ice.jpg", "B-Burst": "images/gbp-b-burst.jpg", "Peach Lemonade": "images/gbp-peach-lemonade.jpg", "Mexico Mango": "images/gbp-mexico-mango.jpg", "Sour Watermelon Drop": "images/gbp-sour-watermelon-drop.jpg"} },
   { name:"Geek Bar Pulse X", brand:"Geek Bar", category:"Vapes", price:25, desc:"25K puffs", status:"in", color:"#e3d3f0",
-    flavors:["Orange Fcuking Fab", "Orange Jam", "Lemon Heads"], soldOut:[],
-    photos:{ "Orange Fcuking Fab":"images/gbx-orange-fcuking-fab.jpg", "Orange Jam":"images/gbx-orange-jam.jpg", "Lemon Heads":"images/gbx-lemon-heads.jpg" } },
+    flavors:["Pink and Blue", "Sour Apple Ice", "Sour Straws", "Blue Razz Ice", "Strawberry Kiwi Ice", "Banana Taffy Freeze", "Lemon Heads", "Orange Fcuking Fab", "Orange Jam"], soldOut:[],
+    photos:{"Pink and Blue": "images/gbx-pink-and-blue.jpg", "Sour Apple Ice": "images/gbx-sour-apple-ice.jpg", "Sour Straws": "images/gbx-sour-straws.jpg", "Blue Razz Ice": "images/gbx-blue-razz-ice.jpg", "Strawberry Kiwi Ice": "images/gbx-strawberry-kiwi-ice.jpg", "Banana Taffy Freeze": "images/gbx-banana-taffy-freeze.jpg", "Lemon Heads": "images/gbx-lemon-heads.jpg", "Orange Fcuking Fab": "images/gbx-orange-fcuking-fab.jpg", "Orange Jam": "images/gbx-orange-jam.jpg"} },
   { name:"Geek Bar Pulse X2", brand:"Geek Bar", category:"Vapes", price:30, desc:"50K puffs", status:"in", color:"#f4d5dc",
-    flavors:["Blue Razz Ice", "Wild Cherry Slush", "Banana Taffy Freeze", "Sour Fcuking Fab", "Blackberry Blueberry", "Blueberry Jam"], soldOut:[],
-    photos:{ "Blue Razz Ice":"images/gbx2-blue-razz-ice.jpg", "Wild Cherry Slush":"images/gbx2-wild-cherry-slush.jpg", "Banana Taffy Freeze":"images/gbx2-banana-taffy-freeze.jpg", "Sour Fcuking Fab":"images/gbx2-sour-fcuking-fab.jpg", "Blackberry Blueberry":"images/gbx2-blackberry-blueberry.jpg", "Blueberry Jam":"images/gbx2-blueberry-jam.jpg" } },
+    flavors:["Blueberry Jam", "Sour Straws", "Blue Rancher", "Sour Fcuking Fab", "Raspberry Jam", "Wild Cherry Slush", "Dualicious", "Banana Taffy Freeze"], soldOut:[],
+    photos:{"Blueberry Jam": "images/gbx2-blueberry-jam.jpg", "Sour Straws": "images/gbx2-sour-straws.jpg", "Blue Rancher": "images/gbx2-blue-rancher.jpg", "Sour Fcuking Fab": "images/gbx2-sour-fcuking-fab.jpg", "Raspberry Jam": "images/gbx2-raspberry-jam.jpg", "Wild Cherry Slush": "images/gbx2-wild-cherry-slush.jpg", "Dualicious": "images/gbx2-dualicious.jpg", "Banana Taffy Freeze": "images/gbx2-banana-taffy-freeze.jpg"} },
   { name:"Flum Float Mello Pro", brand:"Flum", category:"Vapes", price:25, desc:"50K puffs", status:"in", color:"#d6ebe3",
-    flavors:["Strawberry Kiwi", "Strawberry Splash", "Vienna Bliss", "Sour Mango Pineapple", "Watermelon Icy", "Strawmelon", "Icy Mint", "Sour Apple Icy", "Cool Mint", "Miami Mint"], soldOut:[],
-    photos:{ "Watermelon Icy":"images/flum-mp-watermelon-icy.jpg", "Strawmelon":"images/flum-mp-strawmelon.jpg", "Sour Apple Icy":"images/flum-mp-sour-apple-icy.jpg", "Cool Mint":"images/flum-mp-cool-mint.jpg", "Miami Mint":"images/flum-mp-miami-mint.jpg", "Sour Mango Pineapple":"images/flum-mp-sour-mango-pineapple.jpg" } },
-  { name:"UT Bar", brand:"Flum", category:"Vapes", price:25, desc:"50K puffs", status:"in", color:"#cfe0d8",
-    flavors:["Aloe Watermelon Sour Sweet", "Thai Mango Juice Peach", "Passion Fruit Mango", "Cool Mint Icy Mint", "Raspberry Grape Guava"], soldOut:[],
-    photos:{ "Aloe Watermelon Sour Sweet":"images/flum-ut-aloe-watermelon.jpg", "Thai Mango Juice Peach":"images/flum-ut-thai-mango.jpg", "Passion Fruit Mango":"images/flum-ut-passion-fruit-mango.jpg", "Cool Mint Icy Mint":"images/flum-ut-cool-mint.jpg", "Raspberry Grape Guava":"images/flum-ut-raspberry-grape-guava.jpg" } },
-  { name:"UT Bar Clear Tank", brand:"Flum", category:"Vapes", price:25, desc:"50K puffs", status:"in", color:"#dfe3ea",
-    flavors:["Peach Mango Watermelon", "Blue Razz Ice", "Green Apple Ice"], soldOut:[],
-    photos:{ "Peach Mango Watermelon":"images/flum-ct-peach-mango-watermelon.jpg", "Blue Razz Ice":"images/flum-ct-blue-razz-ice.jpg", "Green Apple Ice":"images/flum-ct-green-apple-ice.jpg" } },
+    flavors:["Clear", "Cool Mint", "Vol.1", "Miami Mint", "Blue Razz Icy", "White Gummy", "Sour Mango Pineapple", "Strawberry Kiwi", "Sour Apple Icy", "Peach Icy", "Strawberry Splash", "Straw Guava", "Strawmelon", "Sweet Matcha", "Straw Mango", "Vienna Bliss"], soldOut:[],
+    photos:{"Clear": "images/flum-mp-clear.jpg", "Cool Mint": "images/flum-mp-cool-mint.jpg", "Miami Mint": "images/flum-mp-miami-mint.jpg", "Blue Razz Icy": "images/flum-mp-blue-razz-icy.jpg", "White Gummy": "images/flum-mp-white-gummy.jpg", "Sour Mango Pineapple": "images/flum-mp-sour-mango-pineapple.jpg", "Sour Apple Icy": "images/flum-mp-sour-apple-icy.jpg", "Peach Icy": "images/flum-mp-peach-icy.jpg", "Straw Guava": "images/flum-mp-straw-guava.jpg", "Strawmelon": "images/flum-mp-strawmelon.jpg"} },
+  { name:"UT Bar Single Flavor", brand:"Flum", category:"Vapes", price:25, desc:"50K puffs", status:"in", color:"#dfe3ea",
+    flavors:["Mix Berry", "Clear", "Aloe Grape", "Orange Slushy", "Gold", "White Gummy", "Icy Mint", "Mango Peach", "Watermelon Icy"], soldOut:[],
+    photos:{"Aloe Grape": "images/flum-ct-aloe-grape.jpg", "White Gummy": "images/flum-ct-white-gummy.jpg", "Icy Mint": "images/flum-ct-icy-mint.jpg", "Mango Peach": "images/flum-ct-mango-peach.jpg"} },
+  { name:"UT Bar Dual Flavor", brand:"Flum", category:"Vapes", price:25, desc:"50K puffs", status:"in", color:"#cfe0d8",
+    flavors:["Miami Mint / Mint Slushy", "White Gummy / Cherry", "Strawberry / Watermelon Icy", "Aloe Watermelon / Sour Sweet", "Cool Mint / Icy Mint", "Watermelon / Icy Slushy"], soldOut:[],
+    photos:{"Miami Mint / Mint Slushy": "images/flum-ut-miami-mint-slushy.jpg", "White Gummy / Cherry": "images/flum-ut-white-gummy-cherry.jpg", "Strawberry / Watermelon Icy": "images/flum-ut-strawberry-watermelon.jpg", "Aloe Watermelon / Sour Sweet": "images/flum-ut-aloe-watermelon.jpg", "Cool Mint / Icy Mint": "images/flum-ut-cool-mint.jpg", "Watermelon / Icy Slushy": "images/flum-ut-watermelon-slushy.jpg"} },
   { name:"Foger", brand:"Foger", category:"Vapes", price:25, status:"in", color:"#f6e3b4" },
   { name:"Al Fakher", brand:"Al Fakher", category:"Vapes", price:25, status:"in", color:"#e7d7bf" },
 
