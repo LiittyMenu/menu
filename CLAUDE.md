@@ -20,7 +20,7 @@ Everything is in `index.html`, in the block marked `EDIT YOUR SHOP HERE`:
   - Pictures live in `images/` (JPEG, about 560px max side). `photos: { "Flavor": "images/x.jpg" }` gives each
     flavor its own picture (tapping a flavor shows it); `image:"images/x.jpg"` is one picture for the whole item.
     When the owner sends a product photo, crop/resize it with Pillow and save it there.
-  - Vapes also have `brand` (Geek Bar, Flum, Foger, Al Fakher). Flum types: Float Mello Pro, UT Bar Single Flavor (Clear Tank), UT Bar Dual Flavor (UT Bar Pro). Vapes show grouped by brand, one box per type
+  - Every item has `brand`; all categories show grouped by brand, one box per type with a picture tile per flavor (same layout everywhere). Vapes `brand` (Geek Bar, Flum, Foger, Al Fakher). Flum types: Float Mello Pro, UT Bar Single Flavor (Clear Tank), UT Bar Dual Flavor (UT Bar Pro). Vapes show grouped by brand, one box per type
     (name + puffs in `desc`, written like "15K puffs"), with a picture tile per flavor.
   - Categories now: Vapes, Hemp Carts, Cigars, Cigarillos, Wraps.
   - Don't list psilocybin/"magic mushroom" products. The owner was told this.

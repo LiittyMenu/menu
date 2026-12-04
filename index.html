@@ -51,6 +51,7 @@ h1{font-family:var(--display);font-weight:400;font-size:clamp(2rem,5vw,2.8rem);l
 main{padding:28px 0 60px}
 .section{display:grid;gap:14px;margin-bottom:36px}
 .brands{display:flex;flex-wrap:wrap;gap:8px}
+.cat-title{font-family:var(--display);font-weight:400;font-size:1.9rem;margin:8px 0 14px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
 .brands .chip{font-size:.85rem;padding:5px 12px}
 .brand{display:grid;gap:14px;margin-bottom:36px}
 .type{display:grid;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
@@ -241,56 +242,56 @@ const ITEMS = [
   { name:"Al Fakher", brand:"Al Fakher", category:"Vapes", price:25, status:"out", color:"#e7d7bf" },
 
   /* ---- Hemp carts & disposables ---- */
-  { name:"Hidden Hills Live Rosin Cart 2g", category:"Hemp Carts", price:30, desc:"THC-P Ultra / D9", status:"in", color:"#dfe8d3",
+  { name:"Hidden Hills Live Rosin Cart 2g", brand:"Hidden Hills", category:"Hemp Carts", price:30, desc:"THC-P Ultra / D9", status:"in", color:"#dfe8d3",
     flavors:["Zazzberry Candy (Hybrid)","Whipped Watermelon (Sativa)","Pineapple Upside Down Cake (Sativa)"], soldOut:[],
     photos:{ "Zazzberry Candy (Hybrid)":"images/hh-zazzberry.jpg", "Whipped Watermelon (Sativa)":"images/hh-whipped-watermelon.jpg", "Pineapple Upside Down Cake (Sativa)":"images/hh-pineapple.jpg" } },
-  { name:"Litty AF Blend Carts", category:"Hemp Carts", price:15, priceLabel:"$15 each · 2 for $25 · 3 for $35", desc:"THCA / THCP / HD9 · 1g cart", status:"in", color:"#f9dccb",
+  { name:"Litty AF Blend Carts", brand:"Litty", category:"Hemp Carts", price:15, priceLabel:"$15 each · 2 for $25 · 3 for $35", desc:"THCA / THCP / HD9 · 1g cart", status:"in", color:"#f9dccb",
     flavors:["Strawberry Lemonade (Sativa)","Tropical Punch (Indica)","Baja Blast (Sativa)"], soldOut:[],
     photos:{ "Strawberry Lemonade (Sativa)":"images/litty-strawberry-lemonade.jpg", "Tropical Punch (Indica)":"images/litty-tropical-punch.jpg", "Baja Blast (Sativa)":"images/litty-baja-blast.jpg" } },
-  { name:"Litty Yetti Blend 3.5g Disposable", category:"Hemp Carts", price:35, status:"in", color:"#cfdcea",
+  { name:"Litty Yetti Blend 3.5g Disposable", brand:"Litty", category:"Hemp Carts", price:35, status:"in", color:"#cfdcea",
     flavors:["Candy Gas (Sativa)"], soldOut:[],
     photos:{ "Candy Gas (Sativa)":"images/yetti-candy-gas.jpg" } },
 
   /* ---- Cigars ---- */
-  { name:"Backwoods 5-Pack", category:"Cigars", price:10, status:"in", color:"#e7d7bf",
+  { name:"Backwoods 5-Pack", brand:"Backwoods", category:"Cigars", price:10, status:"in", color:"#e7d7bf",
     flavors:["Original","Honey","Honey Bourbon","Sweet Aromatic","Dark Stout","Dark Leaf","Banana","Smooth","White","Russian Cream","LA Aromatic"], soldOut:[],
     photos:{ "Original":"images/bwo-original.jpg", "Honey":"images/bwo-honey.jpg", "Honey Bourbon":"images/bwo-honey-bourbon.jpg", "Sweet Aromatic":"images/bwo-sweet-aromatic.jpg", "Dark Stout":"images/bwo-dark-stout.jpg", "Dark Leaf":"images/bwo-dark-leaf.jpg", "Banana":"images/bwo-banana.jpg", "Smooth":"images/bwo-smooth.jpg", "White":"images/bwo-white.jpg", "Russian Cream":"images/bwo-russian-cream.jpg", "LA Aromatic":"images/bwo-la-aromatic.jpg" } },
-  { name:"Zemis", image:"images/zemis.jpg", category:"Cigars", price:10, desc:"5 cigars + 5 wraps", status:"in", color:"#efe0c8" },
+  { name:"Zemis", brand:"Zemis", image:"images/zemis.jpg", category:"Cigars", price:10, desc:"5 cigars + 5 wraps", status:"in", color:"#efe0c8" },
 
   /* ---- Cigarillos ---- */
-  { name:"Dutch Masters", category:"Cigarillos", price:2, priceLabel:"$2 each", status:"in", color:"#e2cdb6",
+  { name:"Dutch Masters", brand:"Dutch Masters", category:"Cigarillos", price:2, priceLabel:"$2 each", status:"in", color:"#e2cdb6",
     flavors:["Silver","Honey Fusion"], soldOut:[],
     photos:{ "Silver":"images/dmo-silver.jpg", "Honey Fusion":"images/dmo-honey-fusion.jpg" } },
-  { name:"Swisher Sweets", category:"Cigarillos", price:2, priceLabel:"$2 each", status:"in", color:"#f2cfd8",
+  { name:"Swisher Sweets", brand:"Swisher Sweets", category:"Cigarillos", price:2, priceLabel:"$2 each", status:"in", color:"#f2cfd8",
     flavors:["Original","Diamonds"], soldOut:[],
     photos:{ "Original":"images/swo-original.jpg", "Diamonds":"images/swo-diamonds.jpg" } },
-  { name:"Show Cigarillos", category:"Cigarillos", price:2, priceLabel:"$2 each", status:"in", color:"#dfe3ea",
+  { name:"Show Cigarillos", brand:"Show", category:"Cigarillos", price:2, priceLabel:"$2 each", status:"in", color:"#dfe3ea",
     flavors:["Silver"], soldOut:[],
     photos:{ "Silver":"images/showo-silver.jpg" } },
 
   /* ---- Wraps ---- */
-  { name:"LooseLeaf 5-Pack", category:"Wraps", price:10, status:"in", color:"#f6e3b4",
+  { name:"LooseLeaf 5-Pack", brand:"LooseLeaf", category:"Wraps", price:10, status:"in", color:"#f6e3b4",
     flavors:["Almighty Leaf","Natural Dark Leaf","Sweet Aromatic","Honey Bourbon","Banana Dream","Watermelon Dream","Strawberry Dream","Peach Dream","Grape Dream"], soldOut:[],
     photos:{ "Almighty Leaf":"images/ll5o-almighty.jpg", "Natural Dark Leaf":"images/ll5o-natural-dark.jpg", "Sweet Aromatic":"images/ll5-sweet-aromatic.jpg", "Honey Bourbon":"images/ll5o-honey-bourbon.jpg", "Banana Dream":"images/ll5o-banana.jpg", "Watermelon Dream":"images/ll5o-watermelon.jpg", "Strawberry Dream":"images/ll5o-strawberry.jpg", "Peach Dream":"images/ll5o-peach.jpg", "Grape Dream":"images/ll5o-grape.jpg" } },
-  { name:"LooseLeaf 2-Pack", category:"Wraps", price:3, status:"in", color:"#f4d5dc",
+  { name:"LooseLeaf 2-Pack", brand:"LooseLeaf", category:"Wraps", price:3, status:"in", color:"#f4d5dc",
     flavors:["Natural Leaf","Natural Leaf Gold","San Andrés","That's a Awful Lot Of Gold","Strawberry Dream","Banana Dream","Amber Dream","Emerald Dream","Purple Dream"], soldOut:[],
     photos:{ "Emerald Dream":"images/ll2o-emerald.jpg", "Natural Leaf":"images/ll2o-natural.jpg", "Natural Leaf Gold":"images/ll2o-natural-gold.jpg", "San Andrés":"images/ll2-san-andres.jpg", "That's a Awful Lot Of Gold":"images/ll2o-awful-gold.jpg", "Strawberry Dream":"images/ll2o-strawberry.jpg", "Banana Dream":"images/ll2o-banana.jpg", "Amber Dream":"images/ll2o-amber.jpg", "Purple Dream":"images/ll2o-purple.jpg" } },
-  { name:"LooseLeaf 2-Pack Specialty", category:"Wraps", price:3.5, status:"in", color:"#f2cfd8",
+  { name:"LooseLeaf 2-Pack Specialty", brand:"LooseLeaf", category:"Wraps", price:3.5, status:"in", color:"#f2cfd8",
     flavors:["Cinnamon Milk","Cookies & Cream","Cookies Blueberry Banana","Russian Cream"], soldOut:[],
     photos:{ "Cinnamon Milk":"images/ll2o-cinnamon-milk.jpg", "Cookies & Cream":"images/ll2o-cookies-cream.jpg", "Cookies Blueberry Banana":"images/ll2o-blueberry-banana.jpg", "Russian Cream":"images/ll2o-russian-cream.jpg" } },
-  { name:"LooseLeaf Chief Keef Grass", image:"images/llo-chief-keef-grass.jpg", category:"Wraps", price:4, status:"in", color:"#d6e7cf" },
-  { name:"LooseLeaf Crush", category:"Wraps", price:4, status:"in", color:"#efe0c8",
+  { name:"LooseLeaf Chief Keef Grass", brand:"LooseLeaf", image:"images/llo-chief-keef-grass.jpg", category:"Wraps", price:4, status:"in", color:"#d6e7cf" },
+  { name:"LooseLeaf Crush", brand:"LooseLeaf", category:"Wraps", price:4, status:"in", color:"#efe0c8",
     flavors:["Reserve Crush Black Edition","Banana Crush"], soldOut:[],
     photos:{ "Reserve Crush Black Edition":"images/crusho-reserve.jpg", "Banana Crush":"images/crusho-banana.jpg" } },
-  { name:"Goodtimes Wraps", category:"Wraps", price:3, priceLabel:"$3 · 2 for $5", status:"in", color:"#d3e6e3",
+  { name:"Goodtimes Wraps", brand:"Goodtimes", category:"Wraps", price:3, priceLabel:"$3 · 2 for $5", status:"in", color:"#d3e6e3",
     flavors:["Natural","Sweet Aroma","Russian Cream","Vanilla","Banana","Dark Vanilla","Dark Russian","Dark Leaf","Dark Sweet","Dark Banana"], soldOut:[],
     photos:{ "Natural":"images/gto-natural.jpg", "Sweet Aroma":"images/gto-sweet-aroma.jpg", "Russian Cream":"images/gto-russian-cream.jpg", "Vanilla":"images/gto-vanilla.jpg", "Banana":"images/gto-banana.jpg", "Dark Vanilla":"images/gto-dark-vanilla.jpg", "Dark Russian":"images/gt-dark-russian.jpg", "Dark Leaf":"images/gto-dark-leaf.jpg", "Dark Sweet":"images/gto-dark-sweet.jpg", "Dark Banana":"images/gto-dark-banana.jpg" } },
-  { name:"Backwoods True Wraps 5-Pack", category:"Wraps", price:11, status:"in", color:"#e2cdb6",
+  { name:"Backwoods True Wraps 5-Pack", brand:"Backwoods", category:"Wraps", price:11, status:"in", color:"#e2cdb6",
     flavors:["Original","Aromatic","Vanilla"], soldOut:[],
     photos:{ "Original":"images/two-original.jpg", "Aromatic":"images/two-aromatic.jpg", "Vanilla":"images/two-vanilla.jpg" } },
-  { name:"Backwoods True Wraps 2-Pack", category:"Wraps", price:4, image:"images/two-2pack.jpg", status:"in", color:"#e7d7bf" },
-  { name:"Grabba Leaf", image:"images/grabbao.jpg", category:"Wraps", price:3, priceLabel:"$3 · 2 for $5", status:"in", color:"#dcc6b4" },
-  { name:"Grabba Leaf Whole Leaf", image:"images/grabbao-whole.jpg", category:"Wraps", price:8, status:"in", color:"#d6e7cf" }
+  { name:"Backwoods True Wraps 2-Pack", brand:"Backwoods", category:"Wraps", price:4, image:"images/two-2pack.jpg", status:"in", color:"#e7d7bf" },
+  { name:"Grabba Leaf", brand:"Grabba Leaf", image:"images/grabbao.jpg", category:"Wraps", price:3, priceLabel:"$3 · 2 for $5", status:"in", color:"#dcc6b4" },
+  { name:"Grabba Leaf Whole Leaf", brand:"Grabba Leaf", image:"images/grabbao-whole.jpg", category:"Wraps", price:8, status:"in", color:"#d6e7cf" }
 ];
 /* ===================================================== */
 
@@ -330,9 +331,10 @@ function renderChips(){
 let activeBrand = "All brands";
 function renderBrands(){
   const el = $("#brands");
-  const show = active === "Vapes";
-  el.hidden = !show; if (!show) return;
-  const brands = ["All brands", ...new Set(ITEMS.filter(i => i.category === "Vapes").map(i => i.brand || "Other"))];
+  const inCat = ITEMS.filter(i => i.category === active);
+  const show = active !== "All" && new Set(inCat.map(i => i.brand || i.name)).size > 1;
+  el.hidden = !show; if (!show){ activeBrand = "All brands"; return; }
+  const brands = ["All brands", ...new Set(inCat.map(i => i.brand || i.name))];
   if (!brands.includes(activeBrand)) activeBrand = "All brands";
   el.innerHTML = brands.map(b => `<button class="chip" type="button" aria-pressed="${b===activeBrand}" data-brand="${esc(b)}">${esc(b)}</button>`).join("");
 }
@@ -369,27 +371,19 @@ function render(){
   renderBrands();
   const q = $("#search").value.trim().toLowerCase();
   const list = ITEMS.filter(i => (active==="All" || i.category===active) &&
-    (active !== "Vapes" || activeBrand === "All brands" || (i.brand || "Other") === activeBrand) &&
+    (active === "All" || activeBrand === "All brands" || (i.brand || i.name) === activeBrand) &&
     (!q || (i.name+" "+(i.brand||"")+" "+(i.desc||"")+" "+i.category+" "+(i.flavors||[]).join(" ")).toLowerCase().includes(q)));
   if (!list.length){ $("#menu").innerHTML = `<p class="empty">No items match “${esc(q)}”. Try another word or pick “All”.</p>`; return; }
   const groups = {};
   list.forEach(i => (groups[i.category] ||= []).push(i));
   $("#menu").innerHTML = Object.entries(groups).map(([cat, items]) => {
-    if (cat === "Vapes"){
-      const byBrand = {};
-      items.forEach(i => (byBrand[i.brand || "Other"] ||= []).push(i));
-      return Object.entries(byBrand).map(([brand, its]) => `
+    const byBrand = {};
+    items.forEach(i => (byBrand[i.brand || i.name] ||= []).push(i));
+    return (active === "All" ? `<h2 class="cat-title">${esc(cat)}</h2>` : "") + Object.entries(byBrand).map(([brand, its]) => `
     <section class="section brand" aria-label="${esc(brand)}">
       <h2>${esc(brand)} <span>${its.length} type${its.length>1?"s":""}</span></h2>
       ${its.map(it => typeHTML(it, q)).join("")}
     </section>`).join("");
-    }
-    return `
-    <section class="section" aria-label="${esc(cat)}">
-      <h2>${esc(cat)} <span>${items.length} item${items.length>1?"s":""}</span></h2>
-      <div class="grid">${items.map(cardHTML).join("")}
-      </div>
-    </section>`;
   }).join("");
 }
 
