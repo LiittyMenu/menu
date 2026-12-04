@@ -265,9 +265,6 @@ const ITEMS = [
   { name:"Swisher Sweets", brand:"Swisher Sweets", category:"Swishers", price:2, priceLabel:"$2 each", status:"in", color:"#f2cfd8",
     flavors:["Original","Diamonds"], soldOut:[],
     photos:{ "Original":"images/swo-original.jpg", "Diamonds":"images/swo-diamonds.jpg" } },
-  { name:"Show Cigarillos", brand:"Show", category:"Cigarillos", price:2, priceLabel:"$2 each", status:"in", color:"#dfe3ea",
-    flavors:["Silver"], soldOut:[],
-    photos:{ "Silver":"images/showo-silver.jpg" } },
 
   /* ---- Wraps ---- */
   { name:"LooseLeaf 5-Pack", brand:"LooseLeaf", category:"Loose Leaf 5 Pack", price:10, status:"in", color:"#f6e3b4",
@@ -290,13 +287,13 @@ const ITEMS = [
     flavors:["Original","Aromatic","Vanilla"], soldOut:[],
     photos:{ "Original":"images/two-original.jpg", "Aromatic":"images/two-aromatic.jpg", "Vanilla":"images/two-vanilla.jpg" } },
   { name:"Backwoods True Wraps 2-Pack", brand:"Backwoods", category:"True Wraps 2 Pack", price:4, image:"images/two-2pack.jpg", status:"in", color:"#e7d7bf" },
-  { name:"Grabba Leaf", brand:"Grabba Leaf", image:"images/grabbao.jpg", category:"Wraps", price:3, priceLabel:"$3 · 2 for $5", status:"in", color:"#dcc6b4" },
-  { name:"Grabba Leaf Whole Leaf", brand:"Grabba Leaf", image:"images/grabbao-whole.jpg", category:"Wraps", price:8, status:"in", color:"#d6e7cf" }
+  { name:"Grabba Leaf", brand:"Grabba Leaf", image:"images/grabbao.jpg", category:"Grabba Leaf", price:3, priceLabel:"$3 · 2 for $5", status:"in", color:"#dcc6b4" },
+  { name:"Grabba Leaf Whole Leaf", brand:"Grabba Leaf", image:"images/grabbao-whole.jpg", category:"Fronto Leaf", price:8, status:"in", color:"#d6e7cf" }
 ];
 /* Category buttons, in this order. A category with no items yet shows "Coming soon". */
 const CATEGORY_ORDER = ["Vapes","Hemp Carts","GoodTime Wraps","Loose Leaf 2 Pack","Loose Leaf 5 Pack","Backwoods","Boss Leaf",
   "Swishers","Dutches","Crush","Zemis","Philly Titan",
-  "True Wraps 2 Pack","True Wraps 5 Pack","Cigarillos","Wraps"];
+  "True Wraps 2 Pack","True Wraps 5 Pack","Grabba Leaf","Fronto Leaf"];
 /* ===================================================== */
 
 const $ = s => document.querySelector(s);
