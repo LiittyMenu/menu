@@ -209,14 +209,13 @@ const SHOP = {
 
 /* QR code settings
    MENU_URL  this page's link. Leave it as "" and the page uses whatever web address it is hosted at.
-   OPEN_HOUR the hour the daily QR code changes (24-hour clock, 9 = 9am). Yesterday's code stops working at this time.
+   The QR code never changes, so it can be printed. Each scan opens the menu for MINUTES.
    MINUTES   how long the menu stays open after each scan                                                   */
 const MENU_URL = "" || (/claude/.test(location.hostname) || location.protocol === "file:"
   ? "https://claude.ai/artifact/V3qL1bVvbBNZo5rZMBsBjz"
   : location.origin + location.pathname);
-const OPEN_HOUR = 9;
-const MINUTES = 10;
-const SECRET = "shop-7Rk2"; // change this to cancel today's code immediately
+const MINUTES = 5;
+const SECRET = "shop-7Rk2"; // changing this makes a new QR code and stops the old one working
 
 const ITEMS = [
   /* ---- Vapes ---- */
@@ -310,7 +309,7 @@ const thumbHTML = (it, f) => { const src = photoOf(it, f);
 const badgeHTML = it => it.status==="out" ? `<span class="badge out">Sold out</span>` : it.isNew ? `<span class="badge new">New</span>` : "";
 
 /* ---------- Daily access code: #menu-<day><check> ---------- */
-function dayKey(){ const t = new Date(Date.now() - OPEN_HOUR*3600000); return t.getFullYear()*10000 + (t.getMonth()+1)*100 + t.getDate(); }
+function dayKey(){ return 1; } // permanent code (was a daily code)
 function check(k){ let h = 2166136261; for (const c of SECRET + ":" + k){ h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36).slice(-5).padStart(5,"0"); }
 const makeCode = k => "menu-" + k.toString(36) + check(k);
 function readCode(hash){

@@ -11,7 +11,7 @@ in one or two plain sentences. Don't ask them to touch GitHub.
 ## Where things are
 
 Everything is in `index.html`, in the block marked `EDIT YOUR SHOP HERE`:
-- `OPEN_HOUR`: hour (24h clock) the daily QR code changes. `MINUTES`: how long each scan lasts (currently 10).
+- The QR code is permanent (it never changes, so it can be printed). `MINUTES`: how long each scan lasts (currently 5).
 - `ITEMS`: one line per product: `name`, `category`, `price`, `desc`, `status`, optional `isNew`, `color`.
   - `status`: `"in"` (in stock), `"low"` (only a few left), `"out"` (sold out, shown faded with a "Sold out" badge).
   - Optional `priceLabel` replaces the shown price (e.g. `"$3 · 2 for $5"`, `"$2 each"`).
@@ -26,7 +26,7 @@ Everything is in `index.html`, in the block marked `EDIT YOUR SHOP HERE`:
   - Don't list psilocybin/"magic mushroom" products. The owner was told this.
   - Categories come from the items, in the order they first appear. A new category name creates a new filter button.
 - Keep `MENU_URL` as is. It works out the site address by itself.
-- Changing `SECRET` cancels today's QR code immediately (only if the owner asks).
+- Changing `SECRET` replaces the QR code and stops the old one working (only if the owner asks).
 
 ## Publishing
 
