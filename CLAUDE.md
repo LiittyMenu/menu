@@ -1,8 +1,8 @@
 # Shop menu: how to update
 
 This repo is the shop's live menu website (GitHub Pages, published from `main`):
-- Menu: https://noohkhalid510-pixel.github.io/menu/
-- Counter tablet QR screen: https://noohkhalid510-pixel.github.io/menu/#counter
+- Menu: https://liittymenu.github.io/menu/
+- Counter tablet QR screen: https://liittymenu.github.io/menu/#counter
 
 The owner is not technical. They will say things like "Blue Razz is out of stock",
 "add X for $20" or "change the price of Y". Make the change, publish it, and confirm
