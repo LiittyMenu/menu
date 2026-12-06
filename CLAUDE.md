@@ -22,7 +22,7 @@ Everything is in `index.html`, in the block marked `EDIT YOUR SHOP HERE`:
     When the owner sends a product photo, crop/resize it with Pillow and save it there.
   - Every item has `brand`; all categories show grouped by brand, one box per type with a picture tile per flavor (same layout everywhere). Vapes `brand` (Geek Bar, Flum, Foger, Al Fakher). Flum types: Float Mello Pro, UT Bar Single Flavor (Clear Tank), UT Bar Dual Flavor (UT Bar Pro). Vapes show grouped by brand, one box per type
     (name + puffs in `desc`, written like "15K puffs"), with a picture tile per flavor.
-  - Categories are listed in `CATEGORY_ORDER` (button order). True Wraps 2 Pack and 5 Pack are separate categories. Empty ones (Philly Titan) show "Coming soon" until items are added.
+  - Categories are listed in `CATEGORY_ORDER` (button order). True Wraps 2 Pack and 5 Pack are separate categories. A category with no items shows "Coming soon".
     "Grabba Leaf" category has 3 items: Grabba Leaf ($3), Grabba Leaf Green Pack ($8), Grabba Fronto Leaf ($8). Show Cigarillos were removed.
   - Don't list psilocybin/"magic mushroom" products. The owner was told this.
   - Categories come from the items, in the order they first appear. A new category name creates a new filter button.
