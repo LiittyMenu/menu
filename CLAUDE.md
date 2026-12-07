@@ -12,6 +12,7 @@ in one or two plain sentences. Don't ask them to touch GitHub.
 
 Everything is in `index.html`, in the block marked `EDIT YOUR SHOP HERE`:
 - The QR code is permanent (it never changes, so it can be printed). `MINUTES`: how long each scan lasts (currently 5).
+  Opening the QR link stores the start time and swaps the address to `#open`, so a refresh keeps the same countdown; only a new scan restarts it.
 - `ITEMS`: one line per product: `name`, `category`, `price`, `desc`, `status`, optional `isNew`, `color`.
   - `status`: `"in"` (in stock), `"low"` (only a few left), `"out"` (sold out, shown faded with a "Sold out" badge).
   - Optional `priceLabel` replaces the shown price (e.g. `"$3 · 2 for $5"`, `"$2 each"`).

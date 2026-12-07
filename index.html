@@ -488,8 +488,8 @@ function counter(){
 
 const timeUp = () => gate("Time\u2019s up. Scan again.");
 
-function menu(){
-  const ends = Date.now() + MINUTES * 60000; // every fresh scan starts a new countdown
+function menu(started){
+  const ends = started + MINUTES * 60000;
   const update = () => {
     const left = ends - Date.now();
     if (left <= 0){ clearInterval(tick); timeUp(); return; }
@@ -507,10 +507,20 @@ function route(){
   clearInterval(tick);
   const hash = location.hash;
   if (hash === "#counter") return counter();
+  if (hash === "#open"){
+    let started = NaN;
+    try { started = Number(localStorage.getItem("menuStart")); } catch(e){}
+    if (started && Date.now() < started + MINUTES * 60000) return menu(started);
+    return timeUp();
+  }
   const k = readCode(hash);
   if (k === null) return gate("Scan the code in store.");
   if (k !== dayKey()) return gate("Scan the code in store.");
-  menu();
+  // A fresh scan: start the timer, then swap the address so a refresh keeps the same countdown.
+  const now = Date.now();
+  try { localStorage.setItem("menuStart", String(now)); } catch(e){}
+  try { history.replaceState(null, "", location.pathname + location.search + "#open"); } catch(e){}
+  menu(now);
 }
 
 window.addEventListener("hashchange", route);
